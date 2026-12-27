@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: ${HOSPITAL_DB_URL:jdbc:mysql://localhost:3306/hospital_db}
+    username: ${HOSPITAL_DB_USER}
+    password: ${HOSPITAL_DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
